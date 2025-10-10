@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SheSync</string>
+    <string name="app_logo">App Logo</string>
+    <string name="app_icon">App Icon</string>
+    <string name="back_button">Back</string>
+    <string name="settings">Settings</string>
+    <string name="dashboard_icon">Dashboard Icon</string>
+    <string name="create_account_title">Create Account</string>
+    <string name="full_name">Full Name</string>>
+    <string name="join_sync">Join SheSync to start tracking</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password"</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="signup">Signup</string>
+    <string name="login">Login</string>
+    <string name="have_acc">Already have an account?</string>
+    <string name="welcome">Welcome to SheSync</string>
+    <string name="cycle_companion">Your Personal Cycle Companion!</string>
+    <string name="she_sync">SheSync</string>
+    <string name="track">Track your cycle with confidence</string>
+    <string name="lets_start">Let\'s Start</string>
+    <string name="restore">Restore My Data</string>
+    <string name="acc">Already have an account?</string>
+    <string name="hello">Hello, Dashboard!</string>
+
+</resources>
