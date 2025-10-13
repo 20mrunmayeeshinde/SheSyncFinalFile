@@ -1,0 +1,75 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/off_white"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Test Notifications 🔔"
+            android:textSize="28sp"
+            android:textColor="@color/pink_primary"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Click each button to test notifications"
+            android:textSize="14sp"
+            android:textColor="@color/gray_text"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnTestPeriodReminder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🌸 Period Reminder"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_pink_rounded"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnTestHydrationReminder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💧 Hydration Reminder"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_pink_rounded"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnTestBackupReminder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💾 Backup Reminder"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_pink_rounded"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnTestMoodReminder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="😊 Mood Reminder"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_pink_rounded"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnTestSelfCareReminder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🌺 Self Care Reminder"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_pink_rounded"/>
+
+    </LinearLayout>
+
+</ScrollView>

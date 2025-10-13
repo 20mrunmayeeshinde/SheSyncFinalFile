@@ -13,26 +13,7 @@
         android:padding="24dp"
         android:gravity="center">
 
-        <!-- Back Button -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="start"
-            android:layout_marginBottom="24dp">
 
-            <ImageButton
-                android:id="@+id/btnBack"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@android:drawable/ic_menu_revert"
-                android:contentDescription="@string/back_button"
-                app:tint="@color/pink_primary" />
-
-
-
-        </LinearLayout>
 
         <!-- Title -->
         <TextView

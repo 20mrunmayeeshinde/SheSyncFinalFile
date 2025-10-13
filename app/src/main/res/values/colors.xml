@@ -20,6 +20,78 @@
 
     <color name="text_black">#000000</color>
 
-        <color name="pink_light">#FFB6D9</color>
 
+
+        <!-- Primary Pink Colors -->
+
+        <color name="pink_light">#FFB6C1</color>
+        <color name="pink_lighter">#FFE4E9</color>
+
+        <color name="pink_darker">#C71585</color>
+
+        <!-- Purple Accent Colors -->
+        <color name="purple_accent">#9370DB</color>
+        <color name="purple_light">#B19CD9</color>
+        <color name="purple_dark">#7B68EE</color>
+
+        <!-- Pastel Colors for UI Elements -->
+        <color name="pastel_pink">#FFD1DC</color>
+        <color name="pastel_purple">#E0BBE4</color>
+        <color name="pastel_blue">#D4E4F7</color>
+        <color name="pastel_mint">#C1E1C1</color>
+        <color name="pastel_peach">#FFDAB9</color>
+        <color name="beige">#F5DEB3</color>
+        <color name="beige_light">#FFF8DC</color>
+
+        <!-- Neutral Colors -->
+
+        <color name="off_white">#FAFAFA</color>
+        <color name="gray_light">#F5F5F5</color>
+        <color name="gray_medium">#E0E0E0</color>
+        <color name="gray_text">#666666</color>
+        <color name="gray_dark">#424242</color>
+        <color name="black">#000000</color>
+
+        <!-- Functional Colors -->
+        <color name="success_green">#90EE90</color>
+        <color name="warning_orange">#FFB347</color>
+        <color name="error_red">#FF6B6B</color>
+
+        <!-- Calendar Specific Colors -->
+        <color name="period_day">#FF69B4</color>
+        <color name="fertile_day">#F5DEB3</color>
+        <color name="ovulation_day">#FFD1DC</color>
+        <color name="today_highlight">#9370DB</color>
+
+        <!-- Transparent Colors -->
+        <color name="pink_transparent">#80FF69B4</color>
+        <color name="purple_transparent">#809370DB</color>
+        <color name="black_overlay">#80000000</color>
+
+
+    <color name="gray1_text">#757575</color>
+
+
+    <!-- Add these lines if they are missing -->
+    <color name="pink_primary1">#E91E63</color>  <!-- Use your actual hex code -->
+    <color name="gray_text1">#808080</color>     <!-- Use your actual hex code -->
+    <color name="light_yellow">#fff9af</color>
+    <color name="light_green">#ddf4e7</color>
+    <color name="light_azure">#d4ebf8</color>
+
+    <color name="pink_primary2">#FF69B4</color>
+    <color name="pink_dark2">#C2185B</color>
+    <color name="gray_text2">#808080</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="pink_light2">#FFE0E6</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="beige1">#faf9ee</color>
+
+    <!-- Main App Colors -->
+        <color name="purple_primary">#6A1B9A</color>
+
+
+        <!-- Calendar State Colors -->
+        <color name="yellow_light">#FFF9C4</color> <!-- For fertile days -->
+        <color name="green_indicator">#4CAF50</color> <!-- For ovulation icon -->
 </resources>

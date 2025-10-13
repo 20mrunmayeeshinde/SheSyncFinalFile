@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Light yellow background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/light_yellow" />
+        </shape>
+    </item>
+    <!-- Small green icon at the bottom -->
+    <item
+        android:drawable="@drawable/ic_ovulation_indicator"
+        android:width="12dp"
+        android:height="12dp"
+        android:gravity="bottom|center_horizontal"
+        android:bottom="4dp" />
+</layer-list>

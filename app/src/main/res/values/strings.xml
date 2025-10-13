@@ -22,5 +22,151 @@
     <string name="restore">Restore My Data</string>
     <string name="acc">Already have an account?</string>
     <string name="hello">Hello, Dashboard!</string>
+    <string name="last_period_question">When was your last period?</string>
+    <string name="period_duration_question">How long does your period usually last?</string>
+    <string name="cycle_length_question">How long is your cycle?</string>
+    <string name="irregular_cycles">I have irregular cycles</string>
+    <string name="next_button">Next</string>
+    <string name="start_tracking">Start Tracking</string>
+    <string name="period_ends">Period Ends</string>
+    <string name="period_started">Period Started</string>
+    <string name="how_feeling">How are you feeling today?</string>
+    <string name="next_period">Next Period</string>
+    <string name="avg_period_lasts">Average Period Lasts</string>
+    <string name="avg_cycle_lasts">Average Cycle Lasts</string>
+    <string name="history">History</string>
+    <string name="backup_restore">Backup &amp; Restore</string>
+    <string name="sync_data">Sync data</string>
+    <string name="rename">Rename</string>
+    <string name="track_others">Track others\' cycles</string>
+    <string name="backup_reminder">Backup reminder</string>
+    <string name="sign_out">Sign out</string>
+    <string name="delete_account">Delete account</string>
+    <string name="today">Today</string>
+    <string name="calendar">Calendar</string>
+    <string name="self_care">Self Care</string>
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+
+    <string name="feeling">How are you feeling?</string>
+    <string name="mood_board_scroll_view">Scrollable area for mood entries</string>
+    <string name="last">When was your last period?</string>
+    <string name="next">Next</string>
+    <string name="usually_last">How long does your period usually last?</string>
+    <string name="days">days</string>
+    <string name="long_cycle">How long is your cycle?</string>
+    <string name="regular">I have irregular cycles</string>
+    <string name="start">Start Tracking</string>
+    <string name="help">Help</string>
+    <string name="menu">Menu</string>
+    <string name="month_placeholder">Oct</string>
+    <string name="date_placeholder">Oct 11</string>
+    <string name="cycle_day_placeholder">Cycle Day 1</string>
+    <string name="tap_to_add_note">Tap to add note</string>
+    <string name="edit_button">Edit</string>
+    <string name="sunday">Sun</string>
+    <string name="monday">Mon</string>
+    <string name="tuesday">Tue</string>
+    <string name="wednesday">Wed</string>
+    <string name="thursday">Thu</string>
+    <string name="friday">Fri</string>
+    <string name="saturday">Sat</string>
+
+
+        <string name="dashboard_period_day_placeholder">Period 1st Day</string>
+        <string name="dashboard_date_range_placeholder">Nov 4 - Next Period</string>
+        <string name="dashboard_woman_illustration">Woman illustration</string>
+        <string name="dashboard_period_ends_button">Period Ends</string>
+        <string name="dashboard_mood_tracker_prompt">How are you feeling today?</string>
+        <string name="dashboard_add_mood">Add mood</string>
+        <string name="dashboard_next_period_label">Next Period</string>
+        <string name="dashboard_next_period_date_placeholder">Dec 2</string>
+        <string name="dashboard_calendar_icon">Calendar</string>
+        <string name="dashboard_avg_period_label">Average Period Lasts</string>
+        <string name="dashboard_avg_period_duration_placeholder">4 Days</string>
+        <string name="dashboard_drop_icon">Drop</string>
+        <string name="dashboard_avg_cycle_label">Average Cycle Lasts</string>
+        <string name="dashboard_avg_cycle_duration_placeholder">28 Days</string>
+        <string name="dashboard_cycle_icon">Cycle</string>
+        <string name="dashboard_history_label">History</string>
+        <string name="dashboard_history_date_placeholder">Oct 7 - Oct 10</string>
+        <string name="dashboard_history_days_placeholder">4</string>
+
+
+        <string name="profile_back_button">Back</string>
+        <string name="profile_backup_restore_title">Backup &amp; Restore</string>
+        <string name="profile_help_button">Help</string>
+        <string name="profile_user_initial_placeholder">M</string>
+        <string name="profile_username_placeholder">mrunmayee</string>
+        <string name="profile_email_placeholder">mrunmayee.ms20@gmail.com</string>
+        <string name="profile_last_sync_placeholder">Last sync time Oct 7 21:51</string>
+        <string name="profile_sync_data_button">Sync Data</string>
+        <string name="profile_rename_option">Rename</string>
+        <string name="profile_arrow_icon">Arrow</string>
+        <string name="profile_track_others_option">Track others\' cycles</string>
+        <string name="profile_backup_reminder_option">Backup reminder</string>
+        <string name="profile_sign_out_option">Sign out</string>
+        <string name="profile_delete_account_option">Delete account</string>
+
+
+        <string name="hydration_title">💧 Hydration Reminder</string>
+        <string name="hydration_subtitle">Stay hydrated! Drink 8 glasses of water daily.</string>
+        <string name="log_water_button">Log Water</string>
+        <string name="exercise_title">🧘‍♀️ Exercise Tracker</string>
+        <string name="exercise_subtitle">Light exercise can help reduce period cramps.</string>
+        <string name="log_exercise_button">Log Exercise</string>
+        <string name="sleep_title">😴 Sleep Tracker</string>
+        <string name="sleep_subtitle">Get 7 to 9 hours of sleep for better cycle health.</string>
+        <string name="log_sleep_button">Log Sleep</string>
+        <string name="meditation_title">🧘 Meditation</string>
+        <string name="meditation_subtitle">Practice mindfulness to reduce stress and anxiety.</string>
+        <string name="start_meditation_button">Start Meditation</string>
+    <string name="enable">Enable Notifications</string>
+    <string name="permission">To get timely reminders and updates, please allow notification permissions.</string>
+    <string name="allow">Allow</string>
+    <string name="not">Not Now</string>
+    <string name="last_sync_time">Last sync time %1$s</string>
+    <string name="go_to_today">Go to today</string>
+    <string name="hello1">Hello World from Self Care!</string>
+
+        <string name="self_care_title">Self Care Tips and Resources</string>
+        <string name="watch_and_learn_title">Watch and Learn:</string>
+
+        <string name="video_title_effortless_habits">Effortless Self-Care Habits of THAT Woman</string>
+        <string name="video_subtitle_youtube">Tap to watch on YouTube</string>
+
+        <string name="video_title_practice_self_care">How to practice self care that really works</string>
+
+        <string name="video_title_10_tips">10 Self Care Tips To Start Right Away</string>
+
+        <string name="video_title_importance">The Importance of Self-Care</string>
+
+
+        <!-- Existing strings... -->
+
+
+
+        <!-- Notification Messages -->
+        <string name="period_reminder_title">Period Coming Soon! 🌸</string>
+        <string name="period_reminder_text">Your period is expected in 3 days! Time to prepare! 💕</string>
+
+        <string name="hydration_reminder_title">Stay Hydrated! 💧</string>
+        <string name="hydration_reminder_text">Time to drink some water! Your body will thank you! 💕</string>
+
+        <string name="backup_reminder_title">SheSync Backup Reminder 💾</string>
+        <string name="backup_reminder_text">Don\'t forget to sync your data to keep it safe! 💕</string>
+
+        <string name="mood_reminder_title">How are you feeling? 😊</string>
+        <string name="mood_reminder_text">Take a moment to check in with yourself! Track your mood today 💭</string>
+
+        <string name="self_care_reminder_title">Self Care Time! 🌺</string>
+        <string name="self_care_reminder_text">Remember to take care of yourself today! You deserve it! 💖</string>
+
+
+
+
+
+
+
 
 </resources>
