@@ -163,6 +163,42 @@
         <string name="self_care_reminder_text">Remember to take care of yourself today! You deserve it! 💖</string>
 
 
+        <string name="feeling_today_template">Today you\'re feeling: %1$s</string>
+        <string name="notifications_enabled">Thanks! Notifications are enabled.</string>
+        <string name="notifications_disabled">Notifications were disabled.</string>
+        <string name="cycle_day_template">Cycle Day %1$d</string>
+        <string name="days_template">%1$d Days</string>
+    <string name="profile_change_email_option">Change Email</string>
+    <string name="profile_change_password_option">Change Password</string>
+
+        <!-- App Name -->
+
+        <!-- Notification Screen -->
+        <string name="notification_title">Test Notifications 🔔</string>
+        <string name="notification_description">Click each button to test notifications</string>
+
+        <string name="period_reminder">🌸 Period Reminder</string>
+        <string name="hydration_reminder">💧 Hydration Reminder</string>
+
+        <string name="mood_reminder">😊 Mood Reminder</string>
+        <string name="selfcare_reminder">🌺 Self Care Reminder</string>
+
+        <!-- Notification Content -->
+
+        <string name="selfcare_reminder_text">Take a moment for yourself 💕 Practice self-care 🌸</string>
+
+        <!-- Dialog -->
+        <string name="notification_permission_title">Enable Notifications</string>
+        <string name="notification_permission_message">SheSync would like to send you helpful reminders.</string>
+
+        <string name="not_now">Not Now</string>
+    <string name="information">Information</string>
+
+
+
+
+
+
 
 
 

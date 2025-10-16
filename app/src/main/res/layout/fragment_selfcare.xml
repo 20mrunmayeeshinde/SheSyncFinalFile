@@ -45,7 +45,9 @@
                 android:layout_width="120dp"
                 android:layout_height="90dp"
                 android:scaleType="centerCrop"
-                android:background="#E0E0E0" />
+                android:background="#E0E0E0"
+                android:src="@drawable/self_care_video1"
+                android:contentDescription="@string/video_title_effortless_habits" />
 
             <LinearLayout
                 android:layout_width="0dp"
@@ -89,7 +91,11 @@
                 android:layout_width="120dp"
                 android:layout_height="90dp"
                 android:scaleType="centerCrop"
-                android:background="#E0E0E0" />
+                android:background="#E0E0E0"
+                android:src="@drawable/self_care_video2"
+                android:contentDescription="@string/video_title_practice_self_care"
+
+                />
 
             <LinearLayout
                 android:layout_width="0dp"
@@ -133,7 +139,9 @@
                 android:layout_width="120dp"
                 android:layout_height="90dp"
                 android:scaleType="centerCrop"
-                android:background="#E0E0E0" />
+                android:background="#E0E0E0"
+                android:src="@drawable/self_care_video3"
+                android:contentDescription="@string/video_title_10_tips"/>
 
             <LinearLayout
                 android:layout_width="0dp"
@@ -179,7 +187,10 @@
                 android:layout_width="120dp"
                 android:layout_height="90dp"
                 android:scaleType="centerCrop"
-                android:background="#E0E0E0" />
+                android:background="#E0E0E0"
+                android:src="@drawable/self_care_video4"
+                android:contentDescription="@string/video_title_importance"
+                />
 
             <LinearLayout
                 android:layout_width="0dp"
